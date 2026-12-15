@@ -1,0 +1,10 @@
+build/
+install/
+log/
+src/build/
+src/install/
+src/log/
+*.bak
+__pycache__/
+*.pyc
+.DS_Store
