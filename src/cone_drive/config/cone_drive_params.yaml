@@ -1,0 +1,14 @@
+cone_drive:
+  ros__parameters:
+    look_distance: 0.80
+    cluster_tolerance: 0.08
+    min_cluster_points: 2
+    max_cluster_points: 30
+    speed: 0.05
+    kp: 1.0
+    single_cone_offset: 0.25
+    max_pair_dist_diff: 0.35
+    smoothing_alpha: 0.5
+    max_yaw_rate: 1.2
+    min_curve_speed_ratio: 0.5
+    emergency_stop_dist: 0.22
