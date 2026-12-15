@@ -1,14 +1,23 @@
 cone_drive:
   ros__parameters:
+    # 전방 탐색 거리 (m) 및 포인트 클러스터링 조건
     look_distance: 0.80
     cluster_tolerance: 0.08
     min_cluster_points: 2
     max_cluster_points: 30
+
+    # 기본 주행 속도 (m/s) 및 조향 비례 게인
     speed: 0.05
     kp: 1.0
+
+    # 콘 한 개만 보일 때 회피/추종 오프셋 (m) 및 콘 쌍 거리 차 제한 (m)
     single_cone_offset: 0.25
     max_pair_dist_diff: 0.35
+
+    # 목표 헤딩 EMA 스무딩 계수, 최대 각속도 (rad/s), 커브 최소 속도 비율
     smoothing_alpha: 0.5
     max_yaw_rate: 1.2
     min_curve_speed_ratio: 0.5
+
+    # 전방 근접 비상 정지 거리 (m)
     emergency_stop_dist: 0.22
